@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="theme-color" content="#f4f5f7">
-<title>开门助手（自动开单元门）</title>
+<title>开门助手</title>
 <style>
   :root {
     color-scheme: light;
@@ -1056,7 +1056,7 @@ function applyCommunities(list) {
   }
 }
 
-/** 全量刷新：小区列表 + 当前小区门禁（opts.autoOpen 为真时，拿到列表后自动开门） */
+/** 全量刷新：小区列表 + 当前小区门禁 */
 async function refresh(options) {
   const opts = options || {};
   if (state.loading || state.busy) return;
@@ -1066,7 +1066,6 @@ async function refresh(options) {
     return;
   }
 
-  let loaded = false;
   state.loading = true;
   hideBanner();
   el.refreshBtn.classList.add('spinning');
@@ -1084,7 +1083,6 @@ async function refresh(options) {
     state.updatedAt = new Date();
     saveCache();
     hideBanner();
-    loaded = true;
     if (!opts.silent && opts.toastOnSuccess) toast('已刷新');
   } catch (error) {
     handleError(error);
@@ -1092,7 +1090,6 @@ async function refresh(options) {
     state.loading = false;
     el.refreshBtn.classList.remove('spinning');
     renderDoors();
-    if (loaded && opts.autoOpen) autoOpenUnitDoor();
   }
 }
 
@@ -1132,19 +1129,25 @@ async function handleOpenDoor(door, button) {
   button.classList.add('busy');
   showBusy('正在开门…');
 
+  let opened = false;
   try {
     await requestOpenDoor(state.communityId, door.id);
+    opened = true;
     vibrate([12, 60, 24]);
-    toast('开门成功');
+    await sleep(OPEN_SUCCESS_DELAY); // 遮罩多停 0.5s，避免一闪而过
   } catch (error) {
     if (error.isAuth) {
       showBanner('登录状态已失效。<b>请更新同目录 token.txt 里的 token</b>，然后重新部署。');
     }
+    hideBusy();
     toast(error.message || '开门失败', true);
   } finally {
     button.classList.remove('busy');
     hideBusy();
   }
+
+  // 遮罩收起后再弹居中的成功提示，两个东西不会叠在一起
+  if (opened) toast('开门成功');
 }
 
 function handleError(error) {
@@ -1218,53 +1221,12 @@ function initGate() {
   });
 }
 
-/* ---------------- 自动开门（本页和 index.html 的唯一功能差别） ---------------- */
-
-/** 名称里带「单元」的那扇门；有多扇就取第一扇 */
-function findUnitDoor() {
-  return state.doors.find((door) => String(door.name || '').includes('单元')) || null;
-}
-
-/** 拿到门禁列表后自动开单元门，用户不用再点 */
-async function autoOpenUnitDoor() {
-  if (state.busy || state.loading) return;
-
-  const door = findUnitDoor();
-  if (!door) {
-    showBanner('列表里没有名字带「单元」的门，<b>请手动点击</b>要开的那扇。');
-    return;
-  }
-
-  vibrate(18);
-  showBusy('正在自动开门…');
-
-  let opened = false;
-  try {
-    await requestOpenDoor(state.communityId, door.id);
-    opened = true;
-    vibrate([12, 60, 24]);
-    await sleep(OPEN_SUCCESS_DELAY); // 遮罩多停 0.5s，避免一闪而过
-  } catch (error) {
-    if (error.isAuth) {
-      showBanner('登录状态已失效。<b>请更新同目录 token.txt 里的 token</b>，然后重新部署。');
-    }
-    hideBusy();
-    toast(error.message || '开门失败', true);
-  } finally {
-    hideBusy();
-  }
-
-  // 遮罩收起后再弹居中的成功提示
-  if (opened) toast(`已自动开门：${door.name}`);
-}
-
 /* ---------------- 启动 ---------------- */
 
 function bindEvents() {
-  // 手动点刷新也自动开门（书签进来后想再开一次，点刷新即可）
-  el.refreshBtn.addEventListener('click', () => refresh({ toastOnSuccess: true, autoOpen: true }));
+  el.refreshBtn.addEventListener('click', () => refresh({ toastOnSuccess: true }));
   el.communityBtn.addEventListener('click', openSheet);
-  el.emptyRetry.addEventListener('click', () => refresh({ toastOnSuccess: true, autoOpen: true }));
+  el.emptyRetry.addEventListener('click', () => refresh({ toastOnSuccess: true }));
   el.sheetMask.addEventListener('click', (event) => {
     if (event.target === el.sheetMask) hideSheet();
   });
@@ -1288,7 +1250,7 @@ function bindEvents() {
     if (document.visibilityState !== 'visible') return;
     if (state.loading || state.busy) return;
     const stale = !state.updatedAt || Date.now() - state.updatedAt.getTime() > 3 * 60 * 1000;
-    if (stale) refresh({ silent: true, autoOpen: false });
+    if (stale) refresh({ silent: true });
   });
 }
 
@@ -1303,8 +1265,7 @@ function boot() {
 
   loadCache();
   renderDoors();
-  // 打开页面就自动开单元门：silent 不弹「已刷新」，autoOpen 让拿到列表后开门
-  refresh({ silent: true, autoOpen: true });
+  refresh({ silent: true });
 }
 
 /* ---------------- token：手填优先，留空则读 token.txt ---------------- */
