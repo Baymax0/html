@@ -1,0 +1,667 @@
+---
+layout:     post
+title:      "🎨我的 涂鸦手册 ✐"
+subtitle:   "会画画的程序员 找到软妹子做对象的能力 是不会画画的20.74倍以上--我家隔壁的胖大婶"
+date:       2018-05-10 10:29:00
+author:     "Leezw"
+header-img: "img/painting-bg.jpg"
+tags:
+- 生活
+---
+
+<script src="/js/jquery.min.js"></script>
+<link rel="stylesheet" href="/css/zoomify.min.css">
+<script src="/js/zoomify.min.js"></script>
+
+<style>
+    *{
+        padding:0;
+        margin:0;
+        box-sizing: border-box;
+
+    }
+    .waterfall {
+        padding:20px;
+        width: 100%;
+        column-gap: 10px;
+        column-count: 3;
+        margin: 0 auto;
+    }
+
+    .item {
+        margin-bottom: 10px;
+        break-inside: avoid;
+
+
+        background-color: #FFFFFF;
+
+        box-shadow:rgba(0, 0, 0, 0.3) 0px 1px 3px 0px;
+        -moz-box-shadow:rgba(0, 0, 0, 0.3) 0px 1px 3px 0px;
+        -webkit-box-shadow:rgba(0, 0, 0, 0.3) 0px 1px 3px 0px;
+    }
+
+    img {
+        width: 100%;
+        display: block;
+        margin: 0 !important;
+
+    }
+
+    .bm_img_desc , .bm_img_time {
+        color: #444;
+        font-size: 13px;
+        width: 100%;
+        line-height: 20px;
+        padding:0px 16px;
+        margin: 0 !important;
+    }
+
+    @media (min-width: 992px) and (max-width: 1300px) {
+        .waterfall {
+            column-count: 2;
+        }
+
+        
+    }
+
+    @media (min-width: 768px) and (max-width: 991px) {
+        .waterfall {
+            column-count: 2;
+        }
+
+       
+    }
+
+    @media (max-width: 767px) {
+        .waterfall {
+            column-count:2;
+        }
+    }
+</style>
+
+### balabala
+16年以前的图是的qq空间里挖掘回来的....页面用的瀑布流在加载完图片之前好像样式有点问题 
+也不是所有的画 贴了部分
+
+### 最近
+<!-- 
+<div>
+	<div class="col-xs-12 col-md-12 col-sm-12">
+		<img src="/img/painting/woyehenwunai.jpg" alt=" ">
+	</div>
+</div> -->
+
+### 2020
+
+<div class="waterfall">
+	<div class="item">
+		<div class="bm_box">
+			<img  src="/img/blank.gif"  data-src="/img/painting/2020/443252A5091A82264089F06F5D691A28.jpg">
+			<div class="">
+				<p class="bm_img_desc">***</p>
+				<p class="bm_img_time">2020</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img  src="/img/blank.gif"  data-src="/img/painting/2020/AD31C0ABEFE4F67C0774F5C07CC4FA8B.png">
+			<div class="">
+				<p class="bm_img_desc">cute girl</p>
+				<p class="bm_img_time">2020</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img  src="/img/blank.gif"  data-src="/img/painting/2020/8C96B5EAB333FB488B003BF88D787BF6.png">
+			<div class="">
+				<p class="bm_img_desc">东京店铺系列-</p>
+				<p class="bm_img_time">2020</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img  src="/img/blank.gif"  data-src="/img/painting/2020/AA6B6C635E3A0EA084FB8103212E49FA.png">
+			<div class="">
+				<p class="bm_img_desc">“浮世绘”?</p>
+				<p class="bm_img_time">2020</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img  src="/img/blank.gif"  data-src="/img/painting/2020/EFF72B10D2A1372F390DE97DCC43E71B.png">
+			<div class="">
+				<p class="bm_img_desc">cute girl 针管笔不适合画这个</p>
+				<p class="bm_img_time">2020</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img  src="/img/blank.gif"  data-src="/img/painting/2020/8BAB87D5A4C196C4B3B9AD3D6EAFF243.png">
+			<div class="">
+				<p class="bm_img_desc">通行百万</p>
+				<p class="bm_img_time">2020</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+### 2019
+
+<div class="waterfall">
+	<div class="item">
+		<div class="bm_box">
+			<img  src="/img/blank.gif"  data-src="/img/painting/2019/WechatIMG103.jpeg">
+			<div class="">
+				<p class="bm_img_desc">纪念2019最后一个周末</p>
+				<p class="bm_img_time">2019</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img  src="/img/blank.gif"  data-src="/img/painting/2019/WechatIMG353.jpeg">
+			<div class="">
+				<p class="bm_img_desc">企鹅</p>
+				<p class="bm_img_time">2019</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<div>
+				<img  src="/img/blank.gif"  data-src="/img/painting/2019/WechatIMG356.jpeg">
+			</div>
+			<div class="">
+				<p class="bm_img_desc">针管笔画</p>
+				<p class="bm_img_time">2019</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<div>
+				<img   src="/img/blank.gif"  data-src="/img/painting/2019/16c42d3254d3d91de14eb3f03bc2ded1e999b2e6.jpg">
+			</div>
+			<div class="">
+				<p class="bm_img_desc">ipad</p>
+				<p class="bm_img_time">2019</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<div>
+				<img   src="/img/blank.gif"  data-src="/img/painting/2019/90c7eef59c278eb30ec584fba970b8a211aa.jpg">
+			</div>
+			<div class="">
+				<p class="bm_img_desc">ipad</p>
+				<p class="bm_img_time">2019</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<div>
+				<img   src="/img/blank.gif"  data-src="/img/painting/2019/f5ea91abadf7f7bd870a058ac.jpg">
+			</div>
+			<div class="">
+				<p class="bm_img_desc">ipad</p>
+				<p class="bm_img_time">2019</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+### 2018
+
+<div class="waterfall">
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2018/WechatIMG62.jpeg">
+			<div class="">
+				<p class="bm_img_desc">水彩练习</p>
+				<p class="bm_img_time">💭 2018-某月-某日</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2018/WechatIMG65.jpeg">
+			<div class="">
+				<p class="bm_img_desc">画了好几个月的半彩壁画</p>
+				<p class="bm_img_time">💭 2018-某月-某日</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2018/WechatIMG63.jpeg">
+			<div class="">
+				<p class="bm_img_desc">水彩练习</p>
+				<p class="bm_img_time">💭 2018-某月-某日</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2018/WechatIMG64.jpeg">
+			<div class="">
+				<p class="bm_img_desc">水彩练习</p>
+				<p class="bm_img_time">💭 2018-某月-某日</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2018/WechatIMG66.jpeg">
+			<div class="">
+				<p class="bm_img_desc">水彩练习</p>
+				<p class="bm_img_time">💭 2018-某月-某日</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2018/WechatIMG67.jpeg">
+			<div class="">
+				<p class="bm_img_desc">魔兽 小Y</p>
+				<p class="bm_img_time">💭 2018-某月-某日</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2018/WechatIMG68.jpeg">
+			<div class="">
+				<p class="bm_img_desc">水彩练习</p>
+				<p class="bm_img_time">💭 2018-某月-某日</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2018/house.jpg">
+			<div class="">
+				<p class="bm_img_desc">纪念碑谷(第一次用ps画图😆)</p>
+				<p class="bm_img_time">💭 2018-5-10</p>
+			</div>
+		</div>
+	</div>
+
+</div>
+
+### 2014
+
+<div class="waterfall">
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2014/6-7-lishanweilai.jpeg">
+			<div class="">
+				<p class="bm_img_desc">栗山未来</p>
+				<p class="bm_img_time">💭 2014-6-7</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2014/2-16-xingshi.jpeg">
+			<div class="">
+				<p class="bm_img_desc">圣斗士星矢</p>
+				<p class="bm_img_time">💭 2014-2-16</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2014/2-16-shidizai.jpeg">
+			<div class="">
+				<p class="bm_img_desc">星际宝贝</p>
+				<p class="bm_img_time">💭 2014-2-16</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2014/*-*-haizei.JPG">
+			<div class="">
+				<p class="bm_img_desc">海贼全家福.好像少了个人- -</p>
+				<p class="bm_img_time">💭 2014-*-*</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+### 2013
+
+<div class="waterfall">
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2013/1-21-wolverine.jpeg">
+			<div class="">
+				<p class="bm_img_desc">金刚狼</p>
+				<p class="bm_img_time">💭 2013-1-21</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2013/2-5-superman.jpeg">
+			<div class="">
+				<p class="bm_img_desc">superman</p>
+				<p class="bm_img_time">💭 2013-2-5</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2013/5-30-guixianren.jpeg">
+			<div class="">
+				<p class="bm_img_desc">龟仙人-《龙珠》</p>
+				<p class="bm_img_time">💭 2013-5-30</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2013/7-17-suolong.jpeg">
+			<div class="">
+				<p class="bm_img_desc">索隆-《海贼王》</p>
+				<p class="bm_img_time">💭 2013-7-17</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2013/6-10-maomi.jpeg">
+			<div class="">
+				<p class="bm_img_desc">猫咪</p>
+				<p class="bm_img_time">💭 2013-6-10</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2013/1-1-longmao.jpeg">
+			<div class="">
+				<p class="bm_img_desc">龙猫场景</p>
+				<p class="bm_img_time">💭 2013-1-1</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2013/2-16-fadai.jpeg">
+			<div class="">
+				<p class="bm_img_desc">发呆</p>
+				<p class="bm_img_time">💭 2013-2-16</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2013/5-31-waibaiduqiao.jpeg">
+			<div class="">
+				<p class="bm_img_desc">外白渡桥-上海</p>
+				<p class="bm_img_time">💭 2013-5-31</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2013/6-10-songshu.jpeg">
+			<div class="">
+				<p class="bm_img_desc">仓鼠</p>
+				<p class="bm_img_time">💭 2013-6-10</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+### 2012
+
+<div class="waterfall">
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2012/11-29-haibao.jpeg">
+			<div class="">
+				<p class="bm_img_desc">海象人-《魔兽》</p>
+				<p class="bm_img_time">💭 2012-11-29</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2012/11-29-shanqiu.jpeg">
+			<div class="">
+				<p class="bm_img_desc">山丘之王-《魔兽》</p>
+				<p class="bm_img_time">💭 2012-11-29</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2012/1-17-maomi.jpeg">
+			<div class="">
+				<p class="bm_img_desc">猫咪</p>
+				<p class="bm_img_time">💭 2012-1-17</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2012/5-1-tiankongzhichen.jpeg">
+			<div class="">
+				<p class="bm_img_desc">天空之城</p>
+				<p class="bm_img_time">💭 2012-5-1</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2012/6-24-feixingyuan.jpeg">
+			<div class="">
+				<p class="bm_img_desc"></p>
+				<p class="bm_img_time">💭 2012-6-24</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2012/6-24-jixiemichen.jpeg">
+			<div class="">
+				<p class="bm_img_desc">机械迷城</p>
+				<p class="bm_img_time">💭 2012-6-24</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2012/6-24-meizi.jpeg">
+			<div class="">
+				<p class="bm_img_desc"></p>
+				<p class="bm_img_time">💭 2012-6-24</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2012/6-24-xiaozhengtai.jpeg">
+			<div class="">
+				<p class="bm_img_desc">小学生</p>
+				<p class="bm_img_time">💭 2012-6-24</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2012/8-21-mengmeizi.jpeg">
+			<div class="">
+				<p class="bm_img_desc"></p>
+				<p class="bm_img_time">💭 2012-8-21</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+### 2011
+
+<div class="waterfall">
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2011/7-25-daodao.jpeg">
+			<div class="">
+				<p class="bm_img_desc">刀刀</p>
+				<p class="bm_img_time">💭 2011-7-25</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2011/7-25-huoying.jpeg">
+			<div class="">
+				<p class="bm_img_desc">火影</p>
+				<p class="bm_img_time">💭 2011-7-25</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2011/7-25-lianjin.jpeg">
+			<div class="">
+				<p class="bm_img_desc">钢之炼金术师</p>
+				<p class="bm_img_time">💭 2011-7-25</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2011/7-29-sishen.jpeg">
+			<div class="">
+				<p class="bm_img_desc">死神</p>
+				<p class="bm_img_time">💭 2011-7-29</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2011/8-3-meizi.jpeg">
+			<div class="">
+				<p class="bm_img_desc"></p>
+				<p class="bm_img_time">💭 2011-8-3</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2011/8-25-meizi.jpeg">
+			<div class="">
+				<p class="bm_img_desc"></p>
+				<p class="bm_img_time">💭 2011-8-25</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2011/8-25-nanhai.jpeg">
+			<div class="">
+				<p class="bm_img_desc"></p>
+				<p class="bm_img_time">💭 2011-8-25</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+### 2010
+
+<div class="waterfall">
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2010/10-7-xiawu.jpeg">
+			<div class="">
+				<p class="bm_img_desc"></p>
+				<p class="bm_img_time">💭 2010-10-7</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2010/12-13-park.jpeg">
+			<div class="">
+				<p class="bm_img_desc">游乐园</p>
+				<p class="bm_img_time">💭 2010-12-13</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2010/12-20-kenan.jpeg">
+			<div class="">
+				<p class="bm_img_desc">柯南</p>
+				<p class="bm_img_time">💭 2010-12-20</p>
+			</div>
+		</div>
+	</div>
+	<div class="item">
+		<div class="bm_box">
+			<img   src="/img/blank.gif"  data-src="/img/painting/2010/12-20-panda.jpeg">
+			<div class="">
+				<p class="bm_img_desc">panda</p>
+				<p class="bm_img_time">💭 2010-12-20</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+---
+
+
+<script>
+    var num = document.getElementsByTagName('img').length;
+    var img = document.getElementsByTagName("img");
+    // console.log(img[0].children[0])
+    // 存储图片加载到的位置，避免每次都从第一张图片开始遍历
+    console.log(img,num)
+    // var n = 0;
+    // 页面载入完毕加载可视区域内的图片
+    
+    window.onscroll = lazyload;
+    // 监听页面滚动事件
+    function lazyload() {
+        // 可见区域高度
+        var seeHeight = document.documentElement.clientHeight;
+        // 滚动条距离顶部高度
+        var scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+
+        // console.log(seeHeight, scrollTop, img[1].offsetTop)
+        // console.log(n)
+        for (var i = 0; i < img.length; i++) {
+            if (img[i].offsetTop <= seeHeight + scrollTop) {
+                // console.log(img[i].offsetTop, seeHeight, scrollTop)
+
+                if (img[i].getAttribute("src") == "/img/blank.gif") {
+                    img[i].src = img[i].getAttribute("data-src");
+                    console.log(img[i].src)
+                }
+                // n = i + 1;
+            }
+        }
+    }
+
+    window.onload = function(){
+        lazyload();
+    }
+
+	jQuery( document ).ready(function( $ ) {
+		$('img').zoomify();
+	});
+
+</script>
+
+

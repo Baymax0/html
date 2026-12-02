@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>文章 · Lzw</title>
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+</head>
+<body data-page="post">
+
+<nav class="nav" aria-label="路径导航"></nav>
+
+<main class="wrap">
+  <article id="article" class="article">
+    <p class="loading">加载中…</p>
+  </article>
+</main>
+
+<footer class="foot">
+  <span>© <span id="yr">2025</span> Lzw</span>
+  <a class="icp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">浙ICP备2026106655号</a>
+</footer>
+
+<a class="to-top" href="#" aria-label="回到顶部" onclick="return false">↑</a>
+
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+<script src="assets/marked.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
